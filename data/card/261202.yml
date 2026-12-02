@@ -1,0 +1,149 @@
+about:
+  description: "Shared library for Watchman and Eden projects. "
+  license: MIT
+  homepage: 
+  head: 1f959cc
+  archived: false
+  latestVersion: ""
+  latestRelease: ""
+  latestPrerelease: ""
+  collectedAt: 2026-12-02T22:45:59Z
+timeline:
+  created: 2021-10-11
+  lastCommit: 2026-12-02
+  lastVersion: 
+  lastRelease: 
+  lastPrerelease: 
+popularity:
+  star: 14
+  watcher: 11
+  fork: 20
+  release: 0
+  contributor: 129
+  pullRequest: 27
+  issue: 7
+language:
+  C++: 905237
+  Python: 516258
+  CMake: 161859
+  Jinja: 4921
+  C: 3479
+totalBytes: 1591754
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 0
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 0
+    openIssue: 1
+    commit: 64
+  last60d:
+    since: 2026-10-03
+    release: 0
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 0
+    openIssue: 1
+    commit: 182
+  last90d:
+    since: 2026-09-03
+    release: 0
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 0
+    openIssue: 1
+    commit: 272
+  last180d:
+    since: 2026-06-05
+    release: 0
+    mergedPR: 1
+    openPR: 1
+    closedIssue: 0
+    openIssue: 2
+    commit: 409
+  last360d:
+    since: 2025-12-07
+    release: 0
+    mergedPR: 1
+    openPR: 1
+    closedIssue: 0
+    openIssue: 3
+    commit: 726
+  last720d:
+    since: 2024-12-12
+    release: 0
+    mergedPR: 1
+    openPR: 1
+    closedIssue: 0
+    openIssue: 4
+    commit: 1159
+total:
+  release: 0
+  mergedPR: 3
+  openPR: 1
+  closedIssue: 2
+  openIssue: 5
+  commit: 2630
+---
+path: /home/runner/.x-repo/github.com/facebookexperimental/edencommon
+collectedAt: 2026-12-02T22:46:00Z
+loc:
+  Cpp:
+    code: 13287
+    comments: 1699
+    blanks: 2497
+    files: 92
+  Python:
+    code: 11394
+    comments: 1166
+    blanks: 1833
+    files: 41
+  CHeader:
+    code: 7048
+    comments: 3939
+    blanks: 1731
+    files: 75
+  CMake:
+    code: 2902
+    comments: 1212
+    blanks: 403
+    files: 40
+  Yaml:
+    code: 565
+    comments: 30
+    blanks: 97
+    files: 6
+  Jinja2:
+    code: 152
+    comments: 0
+    blanks: 23
+    files: 1
+  C:
+    code: 49
+    comments: 40
+    blanks: 13
+    files: 1
+  Autoconf:
+    code: 14
+    comments: 9
+    blanks: 6
+    files: 2
+  Markdown:
+    code: 0
+    comments: 291
+    blanks: 94
+    files: 5
+  Text:
+    code: 0
+    comments: 1
+    blanks: 0
+    files: 1
+total:
+  code: 35420
+  comments: 8387
+  blanks: 6699
+  files: 264
+---
+
+---
