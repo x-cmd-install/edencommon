@@ -31,22 +31,22 @@ Total: **35,656** lines of code across **255** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 14 · **Forks**: 20 · **Open issues**: 7 · **Contributors**: 130
+- **Stars**: 14 · **Forks**: 19 · **Open issues**: 7 · **Contributors**: 130
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 1 · **Commits**: 2640
+- **Releases**: 0 · **Merged PRs**: 3 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 1 · **Commits**: 2641
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 1 | 0 | 1 | 0 | 74 |
-| last60d | 2026-10-06 | 0 | 1 | 0 | 1 | 0 | 192 |
-| 90d | 2026-09-06 | 0 | 1 | 0 | 1 | 0 | 282 |
-| last180d | 2026-06-08 | 0 | 1 | 0 | 2 | 0 | 419 |
-| 360d | 2025-12-10 | 0 | 1 | 0 | 2 | 1 | 736 |
-| last720d | 2024-12-15 | 0 | 1 | 0 | 3 | 1 | 1166 |
+| 30d | 2026-11-06 | 0 | 1 | 0 | 1 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 1 | 0 | 1 | 0 | 0 |
+| 90d | 2026-09-07 | 0 | 1 | 0 | 1 | 0 | 0 |
+| last180d | 2026-06-09 | 0 | 1 | 0 | 2 | 0 | 0 |
+| 360d | 2025-12-11 | 0 | 1 | 0 | 2 | 1 | 0 |
+| last720d | 2024-12-16 | 0 | 1 | 0 | 3 | 1 | 1166 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for edencommon lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:29:58Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:55:11Z._
