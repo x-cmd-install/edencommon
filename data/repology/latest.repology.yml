@@ -1,3 +1,17 @@
+- repo: liguros_stable
+  srcname: dev-cpp/edencommon
+  visiblename: dev-cpp/edencommon
+  version: 2025.04.14.00
+  origversion: null
+  status: outdated
+  summary: Shared library for Watchman and Eden projects
+  maintainers:
+    - sin-ack@protonmail.com
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT
+  categories:
+    - dev-cpp
 - repo: aosc
   srcname: runtime-common/edencommon
   binname: edencommon
@@ -79,7 +93,7 @@
 - repo: homebrew
   srcname: edencommon
   visiblename: edencommon
-  version: 2026.10.26.00
+  version: 2026.11.30.00
   origversion: null
   status: newest
   summary: Shared library for Watchman and Eden projects
@@ -96,20 +110,6 @@
   version: 2024.11.04.00
   origversion: null
   status: legacy
-  summary: Shared library for Watchman and Eden projects
-  maintainers:
-    - sin-ack@protonmail.com
-    - proxy-maint@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - dev-cpp
-- repo: liguros_stable
-  srcname: dev-cpp/edencommon
-  visiblename: dev-cpp/edencommon
-  version: 2025.04.14.00
-  origversion: null
-  status: outdated
   summary: Shared library for Watchman and Eden projects
   maintainers:
     - sin-ack@protonmail.com
@@ -180,7 +180,7 @@
   visiblename: edencommon
   version: 2026.10.26.00
   origversion: null
-  status: newest
+  status: outdated
   summary: Shared library for Watchman and Eden projects
   maintainers:
     - barracuda156@github
@@ -242,6 +242,19 @@
   srcname: edencommon
   visiblename: edencommon
   version: 2026.01.19.00
+  origversion: null
+  status: outdated
+  summary: Shared library for Meta's source control filesystem tools (EdenFS and Watchman)
+  maintainers:
+    - nixpkgs@kylesferrazza.com
+    - nixpkgs@emily.moe
+    - techknowlogick@gitea.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: edencommon
+  visiblename: edencommon
+  version: 2026.07.27.00
   origversion: null
   status: outdated
   summary: Shared library for Meta's source control filesystem tools (EdenFS and Watchman)
