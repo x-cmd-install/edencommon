@@ -1,17 +1,3 @@
-- repo: liguros_stable
-  srcname: dev-cpp/edencommon
-  visiblename: dev-cpp/edencommon
-  version: 2025.04.14.00
-  origversion: null
-  status: outdated
-  summary: Shared library for Watchman and Eden projects
-  maintainers:
-    - sin-ack@protonmail.com
-    - proxy-maint@gentoo.org
-  licenses:
-    - MIT
-  categories:
-    - dev-cpp
 - repo: aosc
   srcname: runtime-common/edencommon
   binname: edencommon
@@ -33,7 +19,7 @@
   status: outdated
   summary: Shared library for Watchman and Eden projects
   maintainers:
-    - fallback-mnt-aur@repology
+    - cyyynthia@aur
   licenses:
     - MIT
 - repo: aur
@@ -93,7 +79,7 @@
 - repo: homebrew
   srcname: edencommon
   visiblename: edencommon
-  version: 2026.11.30.00
+  version: 2026.12.14.00
   origversion: null
   status: newest
   summary: Shared library for Watchman and Eden projects
@@ -110,6 +96,20 @@
   version: 2024.11.04.00
   origversion: null
   status: legacy
+  summary: Shared library for Watchman and Eden projects
+  maintainers:
+    - sin-ack@protonmail.com
+    - proxy-maint@gentoo.org
+  licenses:
+    - MIT
+  categories:
+    - dev-cpp
+- repo: liguros_stable
+  srcname: dev-cpp/edencommon
+  visiblename: dev-cpp/edencommon
+  version: 2025.04.14.00
+  origversion: null
+  status: outdated
   summary: Shared library for Watchman and Eden projects
   maintainers:
     - sin-ack@protonmail.com
