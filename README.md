@@ -14,14 +14,14 @@ x install edencommon
 
 ## Code insight
 
-Total: **35,972** lines of code across **256** files in the top 5 languages.
+Total: **35,997** lines of code across **256** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Cpp | 13,400 | 1,697 | 2,515 | 92 |
 | Python | 11,517 | 1,170 | 1,851 | 42 |
 | CHeader | 7,056 | 3,939 | 1,731 | 75 |
-| CMake | 3,063 | 1,222 | 414 | 40 |
+| CMake | 3,088 | 1,222 | 415 | 40 |
 | Yaml | 708 | 35 | 117 | 7 |
 
 ## Source
@@ -35,27 +35,18 @@ Total: **35,972** lines of code across **256** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 1 · **Commits**: 2670
+- **Releases**: 0 · **Merged PRs**: 3 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 1 · **Commits**: 2672
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 1 | 0 | 0 | 0 | 75 |
-| last60d | 2026-10-20 | 0 | 1 | 0 | 1 | 0 | 186 |
-| 90d | 2026-09-20 | 0 | 1 | 0 | 1 | 0 | 259 |
-| last180d | 2026-06-22 | 0 | 1 | 0 | 1 | 0 | 431 |
-| 360d | 2025-12-24 | 0 | 1 | 0 | 2 | 1 | 754 |
-| last720d | 2024-12-29 | 0 | 1 | 0 | 3 | 1 | 1184 |
-
-## Distribution status
-
-Reported by **22** distros on [repology.org](https://repology.org/project/edencommon). **1** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2026.12.14.00` | ✅ latest |
-| Nix unstable | `2026.07.27.00` | ⚠️ outdated |
+| 30d | 2026-11-20 | 0 | 1 | 0 | 0 | 0 | 53 |
+| last60d | 2026-10-21 | 0 | 1 | 0 | 1 | 0 | 158 |
+| 90d | 2026-09-21 | 0 | 1 | 0 | 1 | 0 | 250 |
+| last180d | 2026-06-23 | 0 | 1 | 0 | 1 | 0 | 417 |
+| 360d | 2025-12-25 | 0 | 1 | 0 | 2 | 1 | 756 |
+| last720d | 2024-12-30 | 0 | 1 | 0 | 3 | 1 | 1186 |
 
 ## Improve this data
 
@@ -66,4 +57,4 @@ Install metadata for edencommon lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:06:08Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:54:36Z._
