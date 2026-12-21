@@ -41,12 +41,12 @@ Total: **35,997** lines of code across **256** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 1 | 0 | 0 | 0 | 53 |
-| last60d | 2026-10-21 | 0 | 1 | 0 | 1 | 0 | 158 |
-| 90d | 2026-09-21 | 0 | 1 | 0 | 1 | 0 | 250 |
-| last180d | 2026-06-23 | 0 | 1 | 0 | 1 | 0 | 417 |
-| 360d | 2025-12-25 | 0 | 1 | 0 | 2 | 1 | 756 |
-| last720d | 2024-12-30 | 0 | 1 | 0 | 3 | 1 | 1186 |
+| 30d | 2026-11-21 | 0 | 1 | 0 | 0 | 0 | 53 |
+| last60d | 2026-10-22 | 0 | 1 | 0 | 1 | 0 | 158 |
+| 90d | 2026-09-22 | 0 | 1 | 0 | 1 | 0 | 250 |
+| last180d | 2026-06-24 | 0 | 1 | 0 | 1 | 0 | 417 |
+| 360d | 2025-12-26 | 0 | 1 | 0 | 2 | 1 | 756 |
+| last720d | 2024-12-31 | 0 | 1 | 0 | 3 | 1 | 1186 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for edencommon lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:54:36Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:34:16Z._
