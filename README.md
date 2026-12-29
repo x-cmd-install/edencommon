@@ -14,13 +14,13 @@ x install edencommon
 
 ## Code insight
 
-Total: **35,997** lines of code across **256** files in the top 5 languages.
+Total: **36,043** lines of code across **256** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 13,400 | 1,697 | 2,515 | 92 |
+| Cpp | 13,437 | 1,697 | 2,524 | 92 |
 | Python | 11,517 | 1,170 | 1,851 | 42 |
-| CHeader | 7,056 | 3,939 | 1,731 | 75 |
+| CHeader | 7,065 | 3,939 | 1,731 | 75 |
 | CMake | 3,088 | 1,222 | 415 | 40 |
 | Yaml | 708 | 35 | 117 | 7 |
 
@@ -35,18 +35,18 @@ Total: **35,997** lines of code across **256** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 3 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 1 · **Commits**: 2680
+- **Releases**: 0 · **Merged PRs**: 3 · **Open PRs**: 0 · **Closed issues**: 6 · **Open issues**: 1 · **Commits**: 2683
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 0 | 0 | 0 | 0 | 45 |
-| last60d | 2026-10-29 | 0 | 1 | 0 | 1 | 0 | 124 |
-| 90d | 2026-09-29 | 0 | 1 | 0 | 1 | 0 | 236 |
-| last180d | 2026-07-01 | 0 | 1 | 0 | 1 | 0 | 418 |
-| 360d | 2026-01-02 | 0 | 1 | 0 | 2 | 1 | 758 |
-| last720d | 2025-01-07 | 0 | 1 | 0 | 3 | 1 | 1187 |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 0 | 1 | 0 | 1 | 0 | 0 |
+| 90d | 2026-09-30 | 0 | 1 | 0 | 1 | 0 | 0 |
+| last180d | 2026-07-02 | 0 | 1 | 0 | 1 | 0 | 0 |
+| 360d | 2026-01-03 | 0 | 1 | 0 | 2 | 1 | 0 |
+| last720d | 2025-01-08 | 0 | 1 | 0 | 3 | 1 | 1188 |
 
 ## Improve this data
 
@@ -57,4 +57,4 @@ Install metadata for edencommon lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:35:55Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:05:38Z._
